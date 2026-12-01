@@ -6,9 +6,9 @@ author: simon
 layout: page
 ---
 
-<!--#### **Wales Mathematics Colloquium, Gregynog Hall, Newtown, 18th-20th May 2026**-->
+#### **Wales Mathematics Colloquium, Gregynog Hall, Newtown, 24th-26th May 2027**
 
-#### **Wales Mathematics Colloquium, Gregynog Hall, Newtown**
+<!--#### **Wales Mathematics Colloquium, Gregynog Hall, Newtown**-->
 
 This is a long-standing annual event with a broad mathematical outlook across areas of pure and applied mathematics, statistics and OR. It is aimed at bringing together mathematicians at Welsh HEIs, while also welcoming mathematicians from other parts of the UK.
 
@@ -16,26 +16,24 @@ This is a long-standing annual event with a broad mathematical outlook across ar
 
 It plays an important role in fostering mathematical discussion and collaboration between staff and postgraduates in Wales, both on research topics and on higher education policy, and offers a stimulating environment for postgraduate researchers to present their results with ample time for follow-up discussion.
 
-<!--At the 2026 event, the following speakers gave keynote lectures:<BR>
+The following speakers will give keynote lectures:<BR>
 
-[Professor Victoria Gould (York)](https://www.york.ac.uk/maths/people/victoria-gould/): algebraic semigroup theory <BR>
+[Professor Ruth King (Edinburgh)](https://edwebprofiles.ed.ac.uk/profile/ruth-king) <BR>
 
-[Dr Madalin Guta (Nottingham)](https://www.nottingham.ac.uk/mathematics/people/madalin.guta): quantum statistics and information geometry <BR>
+[Professor Apala Majumdar (Manchester)](https://research.manchester.ac.uk/en/persons/apala-majumdar/) <BR>
 
-[Professor John Willis FRS (Cambridge)](https://www.maths.cam.ac.uk/person/jrw1005): theoretical solid mechanics <BR>-->
+[Professor Julia Wolf (Cambridge)](https://www.dpmms.cam.ac.uk/person/jw291) <BR>
 
+The organisers of the 2027 Colloquium are [Karl Schmidt](https://profiles.cardiff.ac.uk/staff/schmidtkm) and [Matthew Lettington](https://profiles.cardiff.ac.uk/staff/lettingtonmc/) from Cardiff University.
 
-<!--Further talks were also given by staff and students. The timetable is available here: [Timetable](media/Gregynog2026_timetable.pdf)-->
-
-<!--The organisers of the 2026 Colloquium were [Gwion Evans](https://www.aber.ac.uk/en/maths/staff-profiles/listing/profile/dfe/) and [Rolf Gohm](https://www.aber.ac.uk/en/maths/staff-profiles/listing/profile/rog/) from Aberystwyth University.-->
-
+Further talks will soon be solicited from staff and students. <!--The timetable is available here: [Timetable](media/Gregynog2026_timetable.pdf)-->
 <!--Registration is now open. Follow the Registration link above to register.-->
-<!--Registration details to follow closer to the event.-->
+Registration details to follow closer to the event.
 <!--Registration for the event has now closed.-->
 
 
-The 2026 Colloquium was supported by the Heilbronn Institute for Mathematical Research (HIMR), through the UKRI/EPSRC
-Additional Funding Programme for Mathematical Sciences, and the QJMAM Fund for Applied Mathematics, administered by the IMA.
+The 2027 Colloquium is supported by the Heilbronn Institute for Mathematical Research (HIMR), through the UKRI/EPSRC
+Additional Funding Programme for Mathematical Sciences, and the London Mathematical Society.
 
 <img style="float: left;" src="media/HIMR logo.png" width="150pt" alt="Heilbronn Logo"><img style="float: center;" src="media/EPSRC-UKRI-logo.png" width="200pt" alt="EPSRC Logo"><img style="float: right;" src="media/qjmam-with-border.jpg" width="200pt" alt="QJMAM Logo">
 
