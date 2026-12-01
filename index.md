@@ -6,7 +6,9 @@ author: simon
 layout: page
 ---
 
-#### **Wales Mathematics Colloquium, Gregynog Hall, Newtown, 24th-26th May 2027**
+### **Wales Mathematics Colloquium, Gregynog Hall, Newtown**
+
+**24th-26th May 2027**
 
 <!--#### **Wales Mathematics Colloquium, Gregynog Hall, Newtown**-->
 
