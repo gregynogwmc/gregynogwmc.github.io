@@ -1,7 +1,7 @@
 ---
 id: 5
-title: Gregynog 2026
-date: 2026-07-02
+title: Gregynog 2027
+date: 2026-12-01
 author: simon
 layout: page
 ---
