@@ -35,7 +35,7 @@ Registration details to follow closer to the event.
 The 2027 Colloquium is supported by the Heilbronn Institute for Mathematical Research (HIMR), through the UKRI/EPSRC
 Additional Funding Programme for Mathematical Sciences, and the London Mathematical Society.
 
-<img style="float: left;" src="media/HIMR logo.png" width="150pt" alt="Heilbronn Logo"><img style="float: center;" src="media/EPSRC-UKRI-logo.png" width="200pt" alt="EPSRC Logo"><img style="float: right;" src="media/qjmam-with-border.jpg" width="200pt" alt="QJMAM Logo">
+<img style="float: left;" src="media/HIMR logo.png" width="140pt" alt="Heilbronn Logo"><img style="float: center;" src="media/EPSRC-UKRI-logo.png" width="200pt" alt="EPSRC Logo"><img style="float: right;" src="media/LMS_logo.png" width="200pt" alt="LMS Logo">
 
 
 
